@@ -1,0 +1,12 @@
+{
+  "version": "agid-pack-manifest-v1",
+  "repository": "agid-repository-governance",
+  "owner": "dawnportinfo-design",
+  "status": "seeded",
+  "createdFor": "AGID staged public repository rollout",
+  "storesPersonalAddressMaterial": false,
+  "heavyDataPolicy": "external-content-addressed-packs",
+  "defaultBranch": "main",
+  "kind": "governance",
+  "scope": "Repository creation, review, privacy, maintainer, and release policy."
+}
